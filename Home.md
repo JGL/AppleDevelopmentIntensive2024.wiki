@@ -6,8 +6,6 @@ Welcome to the Apple Development Intensive 2024 wiki!
 
 [Please see the general CCI wiki for lots of resources on what Apple laptop to buy, borrowing equipment, information about the technical team and lots of useful FAQs (frequently asked questions)](https://wiki.cci.arts.ac.uk).
 
-[Here is the Reading List](Reading-List).
-
 [Here are the People on this course](People).
 
 [A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
