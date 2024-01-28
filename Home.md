@@ -1,6 +1,4 @@
-Welcome to the Apple Development Intensive 2024 wiki!
-
-# Welcome to the Creative Coding Institute's 2023 Diploma in Apple Development Block 1 wiki
+# Welcome to the Apple Development Intensive 2024 wiki!
 
 ## Internal Resources
 
