@@ -70,3 +70,13 @@
 * Favourite book at the moment?[ epoch and artist by david jones](http://wheretheheartbeatsbook.com/)
 * Favourite artist at the moment: tracey emin
 * Favourite thing to do at the moment: lime bike! everywhere.
+
+## Enrico Arapi
+
+- aka @en3coa on Instagram aka [Scratchin Samurai](https://www.mess.be/inickgenwuname.php).
+- Hyped to be here!
+- Graphic and Media Design Y1 @ LCC
+- Favourite song : [Saint Pablo by Kanye West](https://www.youtube.com/watch?v=5KW0JJsU-5g)
+- Favourite book : [Been reading Neuromancer, ironically](https://en.wikipedia.org/wiki/Neuromancer)
+- Favourite artist : [photontide](https://www.instagram.com/photontide/)
+- Favourite thing to do : I will confess I have been playing an unhealthy amount of Cyberpunk 2077 haha (https://www.cyberpunk.net/gb/en/)
