@@ -100,3 +100,14 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? A Little Life by Hanya Yanagihara
 - Favourite artist at the moment: Es Devlin
 - Favourite thing to do at the moment: cycling
+
+## Abani Malla
+
+- aka Violent Swami 🥷 (all thanks to Wu-Tang, I'm aware of my hidden traits!) 
+- You can call me Abani. My pronouns are she/her 🙋🏻‍♀️
+- I'm curious and excited to be here!
+- I'm pursuing my MA in Applied Imagination at Central Saint Martins.
+- I'm currently listening to a Nepali song called [Kalo Keshma Reli Mai ](https://open.spotify.com/track/0pW3kDsL5AdXJPBTygKzeF?si=91a05c8fd10b44de) by Dinesh Dhakal. I love the music composition and it reminds me of home.
+- Currenly, primarily, reading "Design as Politics" by Tony Fry! It's awesome so far.
+- I love the works of [Ed Merlin Murray](https://www.instagram.com/e.merlinmurray?igsh=MTc2OGZrcGhybDQ4cA==) 
+- I'm enjoying exploring London and getting to know people! ♡ 
