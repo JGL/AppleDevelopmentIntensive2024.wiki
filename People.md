@@ -30,6 +30,7 @@
 - Favourite book at the moment? The Nicomachean Ethics by Aristotle
 - Favourite artist at the moment:  Lorem de loop
 - Favourite thing to do at the moment: yoga 🧘🏻‍♀️
+[click here for funky website](http://www.staggeringbeauty.com/)
 
 ## Zainab Goriawala 
 - Zainab, she/her
