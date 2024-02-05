@@ -176,10 +176,10 @@ aka [Smiling Conquerer]
 
 ## Richelle Lee
 
-- aka @richelle_jinzhuo_lee on Instagram aka [Eratic Bandit - via the Wu-Tang name generator]
-- Favourite song : [async by Ryuichi Sakamoto]
-- Favourite book : [1984]
-- Favourite artist : [Issey Miyake]
+- aka @richelle_jinzhuo_lee on Instagram aka Eratic Bandit - via the Wu-Tang name generator
+- Favourite song : async by Ryuichi Sakamoto
+- Favourite book : Siddhartha
+- Favourite artist : Issey Miyake
 - Favourite thing to do : reading & drawing & wandering
 
 ## Sofya Rakitina
