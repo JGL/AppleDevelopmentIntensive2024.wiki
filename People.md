@@ -36,6 +36,8 @@
 - Zainab, she/her
 - feeling Excited!
 - CSM BA Graphic Communication Design, year 3 
+- Audio book, titlted Colourless by Murakami
+-Favourite thing to do at the moment: Ran a 5K recently, ran 3K this weekend 
 
 ## Soyeon Kim
 
