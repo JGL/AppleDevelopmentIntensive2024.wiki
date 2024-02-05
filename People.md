@@ -91,4 +91,12 @@
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
 
-
+## Vedansha Mishra
+aka [Smiling Conquerer]
+- How to you want people to address you? V, She/Her
+- How are you feeling today? :)
+- What course are you doing at UAL? Fashion Journalism, year 3!
+- Favourite song at the moment? Yellow by Coldplay
+- Favourite book at the moment? A Little Life by Hanya Yanagihara
+- Favourite artist at the moment: Es Devlin
+- Favourite thing to do at the moment: cycling
