@@ -71,12 +71,13 @@
 * Favourite artist at the moment: tracey emin
 * Favourite thing to do at the moment: lime bike! everywhere.
 
-## Enrico Arapi
+## Abani Malla ♡
 
-- aka @en3coa on Instagram aka [Scratchin Samurai](https://www.mess.be/inickgenwuname.php).
-- Hyped to be here!
-- Graphic and Media Design Y1 @ LCC
-- Favourite song : [Saint Pablo by Kanye West](https://www.youtube.com/watch?v=5KW0JJsU-5g)
-- Favourite book : [Been reading Neuromancer, ironically](https://en.wikipedia.org/wiki/Neuromancer)
-- Favourite artist : [photontide](https://www.instagram.com/photontide/)
-- Favourite thing to do : I will confess I have been playing an unhealthy amount of Cyberpunk 2077 haha (https://www.cyberpunk.net/gb/en/)
+- aka Violent Swami 🥷 (all thanks to Wu-Tang, I'm aware of my hidden traits!) 
+- How to you want people to address you? Abani, she/her 🙋🏻‍♀️
+- How are you feeling today? Excited!
+- What course are you doing at UAL? I'm pursuing my MA in Applied Imagination at Central Saint Martins.
+- Favourite song at the moment? It's a Nepali song called [Kalo Keshma Reli Mai ](https://open.spotify.com/track/0pW3kDsL5AdXJPBTygKzeF?si=91a05c8fd10b44de) by Dinesh Dhakal. I love the music composition and it reminds me of home.
+- Favourite book at the moment? Reading "Design as Politics" by Tony Fry! It's awesome so far.
+- Favourite artist at the moment: [Ed Merlin Murray](https://www.instagram.com/e.merlinmurray?igsh=MTc2OGZrcGhybDQ4cA==) 
+- Favourite thing to do at the moment: Exploring London and getting to know people! 
