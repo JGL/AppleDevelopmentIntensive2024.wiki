@@ -119,3 +119,13 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? [Rejected Body](https://www.routledge.com/The-Rejected-Body-Feminist-Philosophical-Reflections-on-Disability/Wendell/p/book/9780415910477)
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
+
+## Enrico Arapi
+
+- aka @en3coa on Instagram aka [Scratchin Samurai](https://www.mess.be/inickgenwuname.php).
+- Hyped to be here!
+- Graphic and Media Design Y1 @ LCC
+- Favourite song : [Saint Pablo by Kanye West](https://www.youtube.com/watch?v=5KW0JJsU-5g)
+- Favourite book : [Been reading Neuromancer, ironically](https://en.wikipedia.org/wiki/Neuromancer)
+- Favourite artist : [photontide](https://www.instagram.com/photontide/)
+- Favourite thing to do : I will confess I have been playing an unhealthy amount of Cyberpunk 2077 haha (https://www.cyberpunk.net/gb/en/)
