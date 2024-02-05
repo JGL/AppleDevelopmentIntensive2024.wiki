@@ -20,15 +20,14 @@
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
 
 
-## Diana Silva :-) 
-## "How do you make 7 even?" "Take away the s."
+## Diana Silva✨
 
 - aka **Shriekin Bandit**
 - How to you want people to address you? Diana, She/Her
 - How are you feeling today? error_code404
 - What course are you doing at UAL? CSM Graphic communication design, year 3!
 - Favourite song at the moment? redrum by 21 savage
-- Favourite book at the moment? The Nicomachean Ethics
+- Favourite book at the moment? The Nicomachean Ethics by Aristotle
 - Favourite artist at the moment:  Lorem de loop
 - Favourite thing to do at the moment: yoga 🧘🏻‍♀️
 
