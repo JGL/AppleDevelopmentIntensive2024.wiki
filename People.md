@@ -151,3 +151,14 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? [Orange]
 - Favourite artist at the moment: [Idk]
 - Favourite thing to do at the moment: Think
+
+## Elsa
+
+- aka jgl aka Zexy Watcher
+- How to you want people to address you? Elsa, she/her
+- How are you feeling today? powerful
+- What course are you doing at UAL? Graphic Communication Design at CSM
+- Favourite song at the moment? 5,6,7,8 (Dance is Life) by Jab
+- Favourite book at the moment? Teaching to Transgress by bell hooks
+- Favourite artist at the moment: Saul Leiter
+- Favourite thing to do at the moment: Play Balders gate!
