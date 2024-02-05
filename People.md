@@ -71,6 +71,16 @@
 * Favourite artist at the moment: tracey emin
 * Favourite thing to do at the moment: lime bike! everywhere.
 
+## Nate Ayileye
+
+- aka nate aka vuzzeho aka Drunken Warrior 😐
+- How to you want people to address you? Nate, he/him
+- How are you feeling today? Hyped!
+- What course are you doing at UAL? Product and Industrial Design at CSM
+- Favourite song at the moment? [Houdini (Extended Cut) by Dua Lipa](https://www.youtube.com/watch?v=YIvwCIwDQT8)
+- Favourite book at the moment? British Rail Designed 1948-97
+- Favourite artist at the moment: Ben Große-Johannböcke
+- Favourite thing to do at the moment: Nothing.
 
 - aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Jing
@@ -80,4 +90,5 @@
 - Favourite book at the moment? [Rejected Body](https://www.routledge.com/The-Rejected-Body-Feminist-Philosophical-Reflections-on-Disability/Wendell/p/book/9780415910477)
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
+
 
