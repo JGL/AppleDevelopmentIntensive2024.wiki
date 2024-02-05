@@ -60,3 +60,13 @@
 - Favourite book at the moment? [On Earth We're Briefly Gorgeous by Ocean Vuong]
 - Favourite artist at the moment: [n/a]
 - Favourite thing to do at the moment: Going to a Pottery Cafe by myself to relax!
+
+
+* gentleman artist
+* How to you want people to address you? Bella, she/her
+* How are you feeling today? epic x
+* What course are you doing at UAL? Painting at Camberwell
+* Favourite song at the moment? I’m this world by moby
+* Favourite book at the moment?[ epoch and artist by david jones](http://wheretheheartbeatsbook.com/)
+* Favourite artist at the moment: tracey emin
+* Favourite thing to do at the moment: lime bike! everywhere.
