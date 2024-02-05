@@ -190,3 +190,14 @@ aka [Smiling Conquerer]
 - Favourite song at the moment? [Immortal by Thy Slaughter]
 - Favourite book at the moment? [cyberfeminism index Mindy Seu](https://cyberfeminismindex.com)
 - Favourite artist at the moment: [Metahaven](https://www.instagram.com/metahaven/)
+
+## Ines
+
+- aka jgl aka Respected Samurai
+- How to you want people to address you? Ines, she/her
+- How are you feeling today? Tangeriney
+- What course are you doing at UAL? Illustration and Visual Media at LCC
+- Favourite song at the moment? Safe Space by Brutalismus3000
+- Favourite book at the moment? The Unbearable Lightness of being
+- Favourite artist at the moment: Barbara Kruegar
+- Favourite thing to do at the moment: Risoprint 
