@@ -41,7 +41,7 @@
 
 ## Soyeon Kim
 
-- aka Smilin Magician
+- aka Smilin Artist
 - How to you want people to address you? Soyeon, she/her
 - How are you feeling today? Energised ;-)
 - What course are you doing at UAL? I’m doing a BA Fine Art course at Chelsea!
