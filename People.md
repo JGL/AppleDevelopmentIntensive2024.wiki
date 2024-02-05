@@ -50,3 +50,14 @@
 - Favourite book at the moment? Current read: Amusing Ourselves to Death
 - Favourite artist at the moment: [Paula Rego](https://www.tate.org.uk/art/artists/paula-rego-1823)
 - Favourite thing to do at the moment: Watching the Vampire Diaries and Buffy the Vampire Slayer, also yoga!
+
+## Enrico Arapi
+
+- aka @en3coa on Instagram aka [Scratchin Samurai - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Enrico is all good :D
+- How are you feeling today? Hyped!
+- What course are you doing at UAL? Graphic and Media Design Y1 @ LCC
+- Favourite song at the moment? [Saint Pablo by Kanye West](https://www.youtube.com/watch?v=5KW0JJsU-5g)
+- Favourite book at the moment? [Neuromancer, unironically](https://en.wikipedia.org/wiki/Neuromancer)
+- Favourite artist at the moment: [photontide](https://www.instagram.com/photontide/)
+- Favourite thing to do at the moment: I will confess I have been playing an unhealthy amount of Cyberpunk 2077 haha (https://www.cyberpunk.net/gb/en/)
