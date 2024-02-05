@@ -38,7 +38,7 @@
 
 ## Soyeon Kim
 
-- aka [Smilin Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- aka Smilin Magician
 - How to you want people to address you? Soyeon, she/her
 - How are you feeling today? Energised ;-)
 - What course are you doing at UAL? I’m doing a BA Fine Art course at Chelsea!
