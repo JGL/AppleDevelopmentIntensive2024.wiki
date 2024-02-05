@@ -35,3 +35,14 @@
 - How to you want people to address you? Zainab, she/her
 - How are you feeling today? Excited!
 - What course are you doing at UAL? CSM BA Graphic Communication Design, year 3 
+
+## Soyeon Kim
+
+- aka [Smilin Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Soyeon, she/her
+- How are you feeling today? Energised ;-)
+- What course are you doing at UAL? I’m doing a BA Fine Art course at Chelsea!
+- Favourite song at the moment? [Everything She Wants by Wham!](https://www.youtube.com/watch?v=Yf_Lwe6p-Cg)
+- Favourite book at the moment? [Current read: Amusing Ourselves to Death]
+- Favourite artist at the moment: [Paula Rego](https://www.tate.org.uk/art/artists/paula-rego-1823)
+- Favourite thing to do at the moment: Watching the Vampire Diaries and Buffy the Vampire Slayer, also yoga!
