@@ -162,3 +162,14 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? Teaching to Transgress by bell hooks
 - Favourite artist at the moment: Saul Leiter
 - Favourite thing to do at the moment: Play Balders gate!
+
+## Hajime Miyagawa
+
+- aka Jim aka Intellectual Observer
+- Hajime He/Him
+- Very good
+- BA Graphic Communication Design CSM
+- X-GENE by XG, The Brave by YOASOBI 
+- 26 weeks to become “Jisuisha” a person who willing to cook for themselves everyday by T Miura - I am really bad at cooking and I will make 2024 as a year of cooking.
+- XG - they slay
+- Print Print Print using uni’s facilities before I lose the access!
