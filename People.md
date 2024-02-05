@@ -181,3 +181,12 @@ aka [Smiling Conquerer]
 - Favourite book : [1984]
 - Favourite artist : [Issey Miyake]
 - Favourite thing to do : reading & drawing & wandering
+
+## Sofya Rakitina
+
+- How to you want people to address you? Sonya, she/her
+- How are you feeling today? Excited!
+- What course are you doing at UAL? graphics at CSM year 2
+- Favourite song at the moment? [Immortal by Thy Slaughter]
+- Favourite book at the moment? [cyberfeminism index Mindy Seu](https://cyberfeminismindex.com)
+- Favourite artist at the moment: [Metahaven](https://www.instagram.com/metahaven/)
