@@ -140,3 +140,14 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? Atomic Habits
 - Favourite artist at the moment:  Banksy
 - Favourite thing to do at the moment: watch netflix while doing my skincare 
+
+## Toni Herda 
+
+- aka toni aka [Gentlemen Conquerer - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Toni, he/they
+- How are you feeling today? Overwhelmed
+- What course are you doing at UAL? I'm a Student on the Diploma in Illustration And Visual Media at the London College Of Communication
+- Favourite song at the moment? [Megaverse by Stray Kids]
+- Favourite book at the moment? [Orange]
+- Favourite artist at the moment: [Idk]
+- Favourite thing to do at the moment: Think
