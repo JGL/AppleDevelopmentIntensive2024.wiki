@@ -57,7 +57,7 @@
 - How are you feeling today? Optimal! 
 - What course are you doing at UAL? I do Animation at LCC
 - Favourite song at the moment? [Fade into you by Mazzy Star](https://www.youtube.com/watch?v=avv2IIdDnnk)
-- Favourite book at the moment? [On Earth We're Briefly Gorgeous by Ocean Vuong]
+- Favourite book at the moment? [On Earth We're Briefly Gorgeous by Ocean Vuong](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwj7kMuWnpSEAxU9ZkEAHegWCE0QFnoECD8QAQ&url=https%3A%2F%2Fwww.goodreads.com%2Fen%2Fbook%2Fshow%2F41880609&usg=AOvVaw2PpIhuf9-ZxTmHeK-JccTL&opi=89978449)
 - Favourite artist at the moment: [n/a]
 - Favourite thing to do at the moment: Going to a Pottery Cafe by myself to relax!
 
