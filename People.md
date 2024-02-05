@@ -21,6 +21,7 @@
 
 
 ## Diana Silva :-) 
+## "How do you make 7 even?" "Take away the s."
 
 - aka **Shriekin Bandit**
 - How to you want people to address you? Diana, She/Her
