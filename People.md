@@ -173,3 +173,11 @@ aka [Smiling Conquerer]
 - 26 weeks to become “Jisuisha” a person who willing to cook for themselves everyday by T Miura - I am really bad at cooking and I will make 2024 as a year of cooking.
 - XG - they slay
 - Print Print Print using uni’s facilities before I lose the access!
+
+## Richelle Lee
+
+- aka @richelle_jinzhuo_lee on Instagram aka [Eratic Bandit - via the Wu-Tang name generator]
+- Favourite song : [async by Ryuichi Sakamoto]
+- Favourite book : [1984]
+- Favourite artist : [Issey Miyake]
+- Favourite thing to do : reading & drawing & wandering
