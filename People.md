@@ -30,3 +30,7 @@
 - Favourite book at the moment? The Nicomachean Ethics
 - Favourite artist at the moment:  Lorem de loop
 - Favourite thing to do at the moment: yoga 🧘🏻‍♀️
+
+## Zainab Goriawala 
+- How to you want people to address you? Zainab, she/her
+- How are you feeling today? Excited!
