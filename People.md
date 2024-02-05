@@ -110,3 +110,12 @@ aka [Smiling Conquerer]
 - Currenly, primarily, reading "Design as Politics" by Tony Fry! It's awesome so far.
 - I love the works of [Ed Merlin Murray](https://www.instagram.com/e.merlinmurray?igsh=MTc2OGZrcGhybDQ4cA==) 
 - I'm enjoying exploring London and getting to know people! ♡ 
+
+- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How to you want people to address you? Jing
+- How are you feeling today? Excited!
+- What course are you doing at UAL? Architecture
+- Favourite song at the moment? [interstellar]( https://www.youtube.com/watch?v=YF1eYbfbH5k&t=1431s)
+- Favourite book at the moment? [Rejected Body](https://www.routledge.com/The-Rejected-Body-Feminist-Philosophical-Reflections-on-Disability/Wendell/p/book/9780415910477)
+- Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
+- Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
