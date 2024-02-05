@@ -129,3 +129,13 @@ aka [Smiling Conquerer]
 - Favourite book : [Been reading Neuromancer, ironically](https://en.wikipedia.org/wiki/Neuromancer)
 - Favourite artist : [photontide](https://www.instagram.com/photontide/)
 - Favourite thing to do : I will confess I have been playing an unhealthy amount of Cyberpunk 2077 haha (https://www.cyberpunk.net/gb/en/)
+
+## Sonam Pahlajani 
+- aka ** Profound Contender**
+- How to you want people to address you? Sonam, She/Her
+- How are you feeling today? Excited
+- What course are you doing at UAL? CSM, Product and Industrial design
+- Favourite song at the moment? Young and Beautiful by Lana
+- Favourite book at the moment? Atomic Habits
+- Favourite artist at the moment:  Banksy
+- Favourite thing to do at the moment: watch netflix while doing my skincare 
