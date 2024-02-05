@@ -49,3 +49,14 @@
 - Favourite book at the moment? Current read: Amusing Ourselves to Death
 - Favourite artist at the moment: [Paula Rego](https://www.tate.org.uk/art/artists/paula-rego-1823)
 - Favourite thing to do at the moment: Watching the Vampire Diaries and Buffy the Vampire Slayer, also yoga!
+
+## Natalia Bednarova
+
+- aka Dynamic Swami 
+- How to you want people to address you? Natalia, she/her
+- How are you feeling today? Optimal! 
+- What course are you doing at UAL? I do Animation at LCC
+- Favourite song at the moment? [Fade into you by Mazzy Star](https://www.youtube.com/watch?v=avv2IIdDnnk)
+- Favourite book at the moment? [On Earth We're Briefly Gorgeous by Ocean Vuong]
+- Favourite artist at the moment: [n/a]
+- Favourite thing to do at the moment: Going to a Pottery Cafe by myself to relax!
