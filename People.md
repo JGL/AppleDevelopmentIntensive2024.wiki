@@ -34,6 +34,7 @@
 
 ## Zainab Goriawala 
 - Zainab, she/her
+- aka name B-loved Mercenary
 - feeling Excited!
 - CSM BA Graphic Communication Design, year 3 
 - Listening to a Audio book right now, titled Colourless by Murakami
