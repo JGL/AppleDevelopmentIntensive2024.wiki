@@ -165,7 +165,7 @@ aka [Smiling Conquerer]
 
 ## Hajime Miyagawa
 
-- aka Jim aka Intellectual Observer
+- aka Jim, aka Intellectual Observer, @howru_soso on insta
 - Hajime He/Him
 - Very good
 - BA Graphic Communication Design CSM
