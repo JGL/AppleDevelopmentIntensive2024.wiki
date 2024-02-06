@@ -201,3 +201,14 @@ aka [Smiling Conquerer]
 - Favourite book at the moment? The Unbearable Lightness of being
 - Favourite artist at the moment: Barbara Kruegar
 - Favourite thing to do at the moment: Risoprint 
+
+## Tze Wei Loke
+
+- aka B-loved Genius
+- How to you want people to address you? Tze Wei, she/her
+- How are you feeling today? Excited! :)
+- What course are you doing at UAL? I am studying BA Illustration at Camberwell College of Arts. 
+- Favourite song at the moment? [Baby Hotline by Jack Stauber](https://youtu.be/ujcNNauxXX0?si=sYBiBe9mtZ2ImttE)
+- Favourite book at the moment? [Rich Dad's Cashflow Quadrant](http://wheretheheartbeatsbook.com/)
+- Favourite artist at the moment: [Lena Yokoyama](https://www.lena-yokoyama.com/)
+- Favourite thing to do at the moment: [Frisbee!](https://www.youtube.com/watch?v=7SEst7XLNIU)
