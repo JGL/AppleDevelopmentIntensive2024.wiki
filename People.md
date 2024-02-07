@@ -19,7 +19,6 @@
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
 
-
 ## Diana Silva✨
 
 - aka **Shriekin Bandit**
@@ -33,6 +32,7 @@
 - [click here for funky website](http://www.staggeringbeauty.com/)
 
 ## Zainab Goriawala 
+
 - Zainab, she/her
 - aka name B-loved Mercenary
 - feeling Excited!
@@ -62,15 +62,16 @@
 - Favourite artist at the moment: [n/a]
 - Favourite thing to do at the moment: Going to a Pottery Cafe by myself to relax!
 
+## Bella Bacon
 
-* gentleman artist
-* How to you want people to address you? Bella, she/her
-* How are you feeling today? epic x
-* What course are you doing at UAL? Painting at Camberwell
-* Favourite song at the moment? I’m this world by moby
-* Favourite book at the moment?[ epoch and artist by david jones](http://wheretheheartbeatsbook.com/)
-* Favourite artist at the moment: tracey emin
-* Favourite thing to do at the moment: lime bike! everywhere.
+- gentleman artist
+- How to you want people to address you? Bella, she/her
+- How are you feeling today? epic x
+- What course are you doing at UAL? Painting at Camberwell
+- Favourite song at the moment? I’m this world by moby
+- Favourite book at the moment?[ epoch and artist by david jones](http://wheretheheartbeatsbook.com/)
+- Favourite artist at the moment: tracey emin
+- Favourite thing to do at the moment: lime bike! everywhere.
 
 ## Nate Ayileye
 
@@ -83,7 +84,8 @@
 - Favourite artist at the moment: Ben Große-Johannböcke
 - Favourite thing to do at the moment: Nothing.
 
-- aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+## Jing
+
 - How to you want people to address you? Jing
 - How are you feeling today? Excited!
 - What course are you doing at UAL? Architecture
@@ -92,8 +94,9 @@
 - Favourite artist at the moment: [Annie Albers](https://www.tate.org.uk/art/artists/anni-albers-3067)
 - Favourite thing to do at the moment: Run! I've been doing my [Couch to 5k](https://www.nhs.uk/live-well/exercise/get-running-with-couch-to-5k/)
 
-## Vedansha Mishra
-aka [Smiling Conquerer]
+## Vedansha Mishra 
+
+- aka [Smiling Conquerer]
 - How to you want people to address you? V, She/Her
 - How are you feeling today? :)
 - What course are you doing at UAL? Fashion Journalism, year 3!
@@ -112,6 +115,8 @@ aka [Smiling Conquerer]
 - Currenly, primarily, reading "Design as Politics" by Tony Fry! It's awesome so far.
 - I love the works of [Ed Merlin Murray](https://www.instagram.com/e.merlinmurray?igsh=MTc2OGZrcGhybDQ4cA==) 
 - I'm enjoying exploring London and getting to know people! ♡ 
+
+# Jing?
 
 - aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 - How to you want people to address you? Jing
